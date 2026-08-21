@@ -1,0 +1,13 @@
+{
+  "name": "enough-speed",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "npx serve .",
+    "check": "node tests/check.mjs",
+    "test:e2e": "playwright test tests/browser.spec.js --browser=chromium"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.62.1"
+  }
+}

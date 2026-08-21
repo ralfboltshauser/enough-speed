@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#f3f1eb" />
+    <meta name="description" content="A speed test that explains what your connection can actually do." />
+    <meta name="color-scheme" content="light" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="icon" href="/icons/icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/icons/icon-192.png" />
+    <link rel="stylesheet" href="/styles.css" />
+    <title>Enough — Internet speed, in plain English</title>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to speed test</a>
+
+    <header class="site-header">
+      <a class="brand" href="/" aria-label="Enough home">
+        <svg class="brand-mark" viewBox="0 0 28 28" aria-hidden="true">
+          <path d="M5 19.5V8.5M10.8 22.5v-17M16.6 18V10M22.4 14.8v-1.6" />
+        </svg>
+        <span>Enough</span>
+      </a>
+      <p class="header-note">Internet speed, in plain English.</p>
+    </header>
+
+    <main id="main" class="shell">
+      <section class="test-panel" aria-labelledby="page-title">
+        <div class="measure-column">
+          <div class="intro" id="intro">
+            <p class="eyebrow">Your connection, explained</p>
+            <h1 id="page-title">How fast is<br />fast enough?</h1>
+            <p class="lede">One honest number, translated into the things you actually do online.</p>
+          </div>
+
+          <div class="measurement" id="measurement" aria-live="off">
+            <div class="reading-row">
+              <span class="reading" id="reading">0</span>
+              <span class="unit">Mbps</span>
+            </div>
+            <p class="status" id="status" role="status" aria-live="polite">Ready when you are.</p>
+            <p class="verdict" id="verdict" aria-live="polite"></p>
+          </div>
+
+          <button class="test-button" id="test-button" type="button">
+            <span class="button-label">Test my speed</span>
+            <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 6l4 4-4 4" /></svg>
+          </button>
+
+          <p class="privacy-note">Usually under 10 seconds · download only · no data stored</p>
+        </div>
+
+        <aside class="capability" aria-labelledby="capability-title">
+          <div class="capability-heading">
+            <p class="eyebrow" id="capability-title">What it can handle</p>
+            <p class="current-capability" id="current-capability">Let’s find out</p>
+          </div>
+
+          <div class="scale-wrap" id="scale-wrap">
+            <div class="scale-track" aria-hidden="true">
+              <div class="scale-fill" id="scale-fill"></div>
+              <div class="scale-tip" id="scale-tip"></div>
+            </div>
+            <ol class="milestones" id="milestones" aria-label="Activities by recommended download speed"></ol>
+          </div>
+        </aside>
+      </section>
+
+      <section class="explainer" aria-labelledby="explainer-title">
+        <div>
+          <p class="eyebrow">A useful estimate, not a promise</p>
+          <h2 id="explainer-title">Bandwidth is only part of the story.</h2>
+        </div>
+        <p>Distance to a service, Wi-Fi quality, latency, network stability, and other people sharing your connection all affect the experience. Enough tests downloads from Cloudflare’s nearby edge and gives you a practical snapshot of this moment.</p>
+        <details>
+          <summary>How this works</summary>
+          <div class="details-body">
+            <p>The test warms up your connection, then downloads progressively larger blocks over multiple connections. It counts the bytes that arrive and divides them by active transfer time. The test adapts its size so slow connections are not punished and fast ones have enough data to calibrate.</p>
+            <p>The activity markers are conservative reference points, informed by official guidance from <a href="https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0060748" rel="noreferrer">Zoom</a>, <a href="https://support.google.com/youtube/answer/78358" rel="noreferrer">YouTube</a>, and <a href="https://help.netflix.com/en/node/306" rel="noreferrer">Netflix</a>. Browsing and messaging thresholds are practical estimates because page weight and app behavior vary widely.</p>
+          </div>
+        </details>
+      </section>
+    </main>
+
+    <footer>
+      <p>Made to answer “is that good?”</p>
+      <p>Measurement powered by Cloudflare’s public speed-test edge.</p>
+    </footer>
+
+    <script src="/app.js" defer></script>
+  </body>
+</html>

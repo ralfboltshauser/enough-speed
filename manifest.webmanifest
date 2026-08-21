@@ -1,0 +1,14 @@
+{
+  "name": "Enough — Internet speed, in plain English",
+  "short_name": "Enough",
+  "description": "A speed test that explains what your connection can actually do.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f3f1eb",
+  "theme_color": "#f3f1eb",
+  "orientation": "any",
+  "icons": [
+    { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
